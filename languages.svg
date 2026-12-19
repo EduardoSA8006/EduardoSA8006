@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="Linguagens mais usadas: Dart 45,0%, Python 26,2%, Luau 9,2%, TypeScript 6,6%, C++ 6,3%, C 3,0%, JavaScript 1,0%, CMake 0,7%, Shell 0,7%, Outras 1,3%">
+  <title>Linguagens mais usadas: Dart 45,0%, Python 26,2%, Luau 9,2%, TypeScript 6,6%, C++ 6,3%, C 3,0%, JavaScript 1,0%, CMake 0,7%, Shell 0,7%, Outras 1,3%</title>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+    .title { font-size: 18px; font-weight: 600; fill: #60A5FA; }
+    .muted { fill: #64748b; }
+    .lang { font-size: 13px; fill: #cbd5e1; }
+    .pct { fill: #64748b; }
+    .empty { font-size: 13px; }
+  </style>
+  <rect width="495" height="195" rx="4.5" fill="#0a1224"/>
+  <defs>
+    <clipPath id="bar"><rect x="25" y="52" width="445" height="10" rx="5"/></clipPath>
+  </defs>
+  <text x="25" y="35" class="title">Linguagens mais usadas</text>
+  <g clip-path="url(#bar)">
+    <rect class="segment" x="25" y="52" width="200.9" height="10" fill="#00B4AB"/>
+    <rect class="segment" x="225.4" y="52" width="116.9" height="10" fill="#3572A5"/>
+    <rect class="segment" x="341.7" y="52" width="41.4" height="10" fill="#00A2FF"/>
+    <rect class="segment" x="382.7" y="52" width="29.9" height="10" fill="#3178c6"/>
+    <rect class="segment" x="412.1" y="52" width="28.5" height="10" fill="#f34b7d"/>
+    <rect class="segment" x="440.1" y="52" width="13.8" height="10" fill="#555555"/>
+    <rect class="segment" x="453.3" y="52" width="5.1" height="10" fill="#f1e05a"/>
+    <rect class="segment" x="457.9" y="52" width="3.8" height="10" fill="#DA3434"/>
+    <rect class="segment" x="461.2" y="52" width="3.6" height="10" fill="#89e051"/>
+    <rect class="segment" x="464.3" y="52" width="6.2" height="10" fill="#64748b"/>
+  </g>
+  <circle cx="30" cy="87.5" r="5" fill="#00B4AB"/>
+  <text x="42" y="92" class="lang">Dart <tspan class="pct">45,0%</tspan></text>
+  <circle cx="30" cy="108.5" r="5" fill="#3572A5"/>
+  <text x="42" y="113" class="lang">Python <tspan class="pct">26,2%</tspan></text>
+  <circle cx="30" cy="129.5" r="5" fill="#00A2FF"/>
+  <text x="42" y="134" class="lang">Luau <tspan class="pct">9,2%</tspan></text>
+  <circle cx="30" cy="150.5" r="5" fill="#3178c6"/>
+  <text x="42" y="155" class="lang">TypeScript <tspan class="pct">6,6%</tspan></text>
+  <circle cx="30" cy="171.5" r="5" fill="#f34b7d"/>
+  <text x="42" y="176" class="lang">C++ <tspan class="pct">6,3%</tspan></text>
+  <circle cx="265" cy="87.5" r="5" fill="#555555"/>
+  <text x="277" y="92" class="lang">C <tspan class="pct">3,0%</tspan></text>
+  <circle cx="265" cy="108.5" r="5" fill="#f1e05a"/>
+  <text x="277" y="113" class="lang">JavaScript <tspan class="pct">1,0%</tspan></text>
+  <circle cx="265" cy="129.5" r="5" fill="#DA3434"/>
+  <text x="277" y="134" class="lang">CMake <tspan class="pct">0,7%</tspan></text>
+  <circle cx="265" cy="150.5" r="5" fill="#89e051"/>
+  <text x="277" y="155" class="lang">Shell <tspan class="pct">0,7%</tspan></text>
+  <circle cx="265" cy="171.5" r="5" fill="#64748b"/>
+  <text x="277" y="176" class="lang">Outras <tspan class="pct">1,3%</tspan></text>
+</svg>
